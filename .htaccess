@@ -1,0 +1,14 @@
+# Redirección básica a index.php y seguridad mínima
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
+</IfModule>
+
+<FilesMatch "\.(ini|env|sql|json|md)$">
+  Require all denied
+</FilesMatch>
