@@ -2,8 +2,8 @@
 /**
  * Configuración general de la app.
  */
-// define('APP_NAME', 'CRM Cobranzas');
-// define('SESSION_NAME', 'crm_cobranzas');
+define('APP_NAME', 'CRM Cobranzas');
+define('SESSION_NAME', 'crm_cobranzas');
 define('PAGE_SIZE', 50);
 
 define('BASE_PATH', dirname(__DIR__));
